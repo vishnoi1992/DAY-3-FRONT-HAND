@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MNIST CNN Digit Recognition</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <section class="card">
+      <h1>MNIST CNN Digit Recognition</h1>
+      <p class="subtitle">Upload a handwritten digit image and get a prediction from your FastAPI CNN model.</p>
+
+      <div class="upload-area">
+        <label for="imageInput" class="upload-label">Choose Test Image</label>
+        <input id="imageInput" type="file" accept="image/*">
+        <p id="fileName">No image selected</p>
+      </div>
+
+      <div class="preview-section">
+        <div>
+          <h2>Image Preview</h2>
+          <div class="canvas-wrapper">
+            <canvas id="previewCanvas" width="280" height="280"></canvas>
+          </div>
+        </div>
+
+        <div class="result-box">
+          <h2>Prediction</h2>
+          <div id="prediction" class="digit">—</div>
+          <p id="confidence">Confidence: —</p>
+          <p id="status" class="status">Select an image to begin.</p>
+        </div>
+      </div>
+
+      <button id="predictButton" disabled>Predict Digit</button>
+
+      <div class="api-info">
+        <strong>API:</strong>
+        <span>https://utu-fdp-day-3.onrender.com/</span>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
